@@ -1,0 +1,23 @@
+# Binaries
+fleet
+device-simulator-*
+*.exe
+*.out
+
+# Go build artifacts
+*.o
+*.a
+*.so
+
+# Test output
+*.test
+
+# Environment
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+docs/requirements.md
