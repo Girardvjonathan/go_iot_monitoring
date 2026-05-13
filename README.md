@@ -71,8 +71,4 @@ curl http://localhost:6733/api/v1/devices/60-6b-44-84-dc-64/stats
 
 ## Simulate devices
 
-A pre-built simulator binary is included for local testing:
-
-```bash
-./device-simulator-mac-amd64
-```
+You need a pre-built simulator binary for local testing.
